@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qena AI - ذكاء اصطناعي المستقبل</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Scan lines -->
+<div class="scanlines"></div>
+
+<!-- Background -->
+<div class="grid-bg"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+<canvas id="particles-canvas"></canvas>
+
+<!-- Loader -->
+<div id="loader">
+  <div style="position:relative; display:flex; align-items:center; justify-content:center; width:200px; height:200px;">
+    <div class="loader-ring2"></div>
+    <div class="loader-ring"></div>
+    <img src="assets/logo-q.jpg" class="loader-logo" alt="Q">
+  </div>
+  <div class="loader-text">QENA AI</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- Nav -->
+<nav>
+  <div class="nav-logo">
+    <img src="assets/logo-q.jpg" alt="Qena AI">
+    <span class="nav-title">QENA AI</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero">الرئيسية</a></li>
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#features">الإمكانيات</a></li><li><a href="#team">من نحن</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hex-deco" style="top:10%; right:5%; opacity:0.3;"></div>
+  <div class="hex-deco" style="bottom:20%; left:3%; opacity:0.15; width:300px; height:300px;"></div>
+
+  <div class="hero-badge">
+    <div class="badge-dot"></div>
+    الجيل القادم من الذكاء الاصطناعي
+  </div>
+
+  <img src="assets/logo-q.jpg" class="hero-logo" alt="Qena AI Logo">
+
+  <h1 class="hero-title">QENA AI</h1>
+  <p class="hero-subtitle">منصة الذكاء الاصطناعي المستقبلية</p>
+  <p class="hero-desc">اكتشف عالماً جديداً من التقنية المتقدمة. أدواتنا الذكية مصممة لتحويل إبداعك إلى واقع لا محدود.</p>
+
+  <div class="hero-cta">
+    <a href="#services" class="btn-primary">استكشف الخدمات</a>
+    <a href="#about" class="btn-secondary">تعرف علينا</a>
+  </div>
+
+  <div class="scroll-ind">
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- Stats -->
+<section class="stats-section">
+  <div class="stats-grid reveal">
+    <div class="stat-item">
+      <div class="stat-num">2</div>
+      <div class="stat-label">منصة ذكاء اصطناعي</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">∞</div>
+      <div class="stat-label">إمكانيات إبداعية</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">AI</div>
+      <div class="stat-label">تقنية متقدمة</div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services-section" id="services">
+  <div class="section-label">— خدماتنا المتقدمة —</div>
+  <h2 class="section-title">منصاتنا الذكية</h2>
+  <p style="color:rgba(224,240,255,0.4); max-width:500px; margin:0 auto; font-size:0.95rem; line-height:1.8;">
+    نقدم لك أحدث أدوات الذكاء الاصطناعي في مجال الإبداع الرقمي
+  </p>
+
+  <div class="services-grid">
+    <!-- Card 1: OSA AI 2 -->
+    <div class="service-card reveal">
+      <div class="card-number">01</div>
+      <div class="card-icon">
+        <img src="assets/logo-osa.jpg" alt="OSA AI 2">
+      </div>
+      <div class="card-title">OSA AI 2</div>
+      <div class="card-desc">
+        حوّل أفكارك إلى مقاطع فيديو وصور مذهلة في ثوانٍ — بقوة الذكاء الاصطناعي وبدون أي خبرة مسبقة. حوّل أفكارك إلى محتوى بصري مبهر.
+      </div>
+      <div class="card-creator">
+        <div class="creator-dot"></div>
+        <span class="creator-name">أسامه البحيري</span>
+      </div>
+      <a href="https://app-940svbbdp24h.appmedo.com/" class="card-btn" target="_blank">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        انتقل للمنصة
+      </a>
+    </div>
+
+    <!-- Card 2: The Light -->
+    <div class="service-card reveal" style="transition-delay: 0.2s; --neon-blue: #bf00ff; border-color: rgba(191,0,255,0.2);">
+      <div class="card-number" style="color:rgba(191,0,255,0.06);">02</div>
+      <div class="card-icon" style="box-shadow: 0 0 20px rgba(191,0,255,0.3);">
+        <img src="assets/logo-light.jpg" alt="The Light">
+      </div>
+      <div class="card-title" style="background:linear-gradient(135deg,#fff,#bf00ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">The Light</div>
+      <div class="card-desc">
+        أطلق إبداعك بلا حدود — منصة تُنتج لك صوراً وفيديوهات احترافية بلمسة ذكية تضيء كل تفصيلة. اكتشف إمكانيات لا حدود لها مع أحدث نماذج الذكاء.
+      </div>
+      <div class="card-creator">
+        <div class="creator-dot" style="background:#a855f7; box-shadow:0 0 8px #a855f7;"></div>
+        <span class="creator-name" style="color:#a855f7;">محمد البحيري</span>
+      </div>
+      <a href="https://app-87c9w24mbdoh.appmedo.com/" class="card-btn" target="_blank"
+         style="color:#bf00ff; border-color:rgba(191,0,255,0.3); background:rgba(191,0,255,0.1);">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        انتقل للمنصة
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+<!-- Features Section -->
+<section class="features-section" id="features">
+  <div style="text-align:center;">
+    <div class="section-label">— ماذا تقدم منصاتنا —</div>
+    <h2 class="section-title">الإمكانيات الكاملة</h2>
+    <p style="color:rgba(224,240,255,0.4); max-width:500px; margin:0 auto; font-size:0.95rem; line-height:1.8;">
+      استكشف كل ما تستطيع فعله مع كل منصة من منصاتنا الذكية
+    </p>
+  </div>
+
+  <div class="features-wrap">
+    <!-- OSA AI 2 Features -->
+    <div class="feature-block reveal">
+      <div class="fb-header">
+        <div class="fb-logo">
+          <img src="assets/logo-osa.jpg" alt="OSA AI 2" onerror="this.parentElement.style.background='linear-gradient(135deg,#001833,#003366)'; this.style.display='none';">
+        </div>
+        <div>
+          <div class="fb-name">OSA AI 2</div>
+          <div class="fb-by">✦ أسامه البحيري</div>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <div class="fi">🎬</div>
+          <span>توليد فيديوهات احترافية بالذكاء الاصطناعي من نص أو صورة</span>
+        </li>
+        <li>
+          <div class="fi">🖼️</div>
+          <span>إنشاء صور فنية وواقعية عالية الجودة بأوامر نصية</span>
+        </li>
+        <li>
+          <div class="fi">✂️</div>
+          <span>تحرير وتعديل الصور والفيديو بأدوات ذكية متقدمة</span>
+        </li>
+        <li>
+          <div class="fi">⚡</div>
+          <span>معالجة سريعة ونتائج فورية بجودة مذهلة</span>
+        </li>
+        <li>
+          <div class="fi">🎨</div>
+          <span>أنماط وأساليب فنية متعددة بضغطة واحدة</span>
+        </li>
+      </ul>
+      <a href="https://app-940svbbdp24h.appmedo.com/" class="card-btn" target="_blank" style="margin-top:30px; display:inline-flex;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        جرّب الآن
+      </a>
+    </div>
+
+    <!-- The Light Features -->
+    <div class="feature-block purple reveal" style="transition-delay:0.2s;">
+      <div class="fb-header purple">
+        <div class="fb-logo purple">
+          <img src="assets/logo-light.jpg" alt="The Light" onerror="this.parentElement.style.background='linear-gradient(135deg,#1a0033,#2d0060)'; this.style.display='none';">
+        </div>
+        <div>
+          <div class="fb-name" style="background:linear-gradient(135deg,#fff,#bf00ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">The Light</div>
+          <div class="fb-by" style="color:#a855f7;">✦ محمد البحيري</div>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <div class="fi purple">🎬</div>
+          <span>توليد فيديوهات احترافية من نص أو صورة</span>
+        </li>
+        <li>
+          <div class="fi purple">🖼️</div>
+          <span>إنشاء صور فنية وواقعية عالية الجودة</span>
+        </li>
+        <li>
+          <div class="fi purple">✂️</div>
+          <span>تحرير وتعديل الصور والفيديو بأدوات ذكية</span>
+        </li>
+        <li>
+          <div class="fi purple">⚡</div>
+          <span>معالجة سريعة ونتائج فورية بجودة مذهلة</span>
+        </li>
+        <li>
+          <div class="fi purple">🎨</div>
+          <span>أنماط وأساليب فنية متعددة بضغطة واحدة</span>
+        </li>
+      </ul>
+      <a href="https://app-87c9w24mbdoh.appmedo.com/" class="card-btn" target="_blank"
+         style="margin-top:30px; display:inline-flex; color:#bf00ff; border-color:rgba(191,0,255,0.3); background:rgba(191,0,255,0.1);">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        جرّب الآن
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="neon-divider"></div>
+
+
+<div class="neon-div" style="width:100%;height:1px;background:linear-gradient(90deg,transparent,#00d4ff,#ffd700,#00d4ff,transparent);box-shadow:0 0 10px rgba(0,212,255,.3);"></div>
+
+<!-- Team -->
+<section id="team" style="position:relative;z-index:1;padding:100px 60px;text-align:center;background:linear-gradient(to bottom,transparent,rgba(191,0,255,.015),transparent);">
+  <div style="font-family:Orbitron,monospace;font-size:.68rem;letter-spacing:5px;color:#ffd700;text-transform:uppercase;margin-bottom:14px;opacity:.8;">— الفريق المؤسس —</div>
+  <h2 style="font-family:Orbitron,monospace;font-size:clamp(1.8rem,4vw,3rem);font-weight:700;background:linear-gradient(135deg,#fff,#00d4ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:14px;">من نحن</h2>
+  <p style="color:rgba(224,240,255,.4);max-width:500px;margin:0 auto;font-size:.93rem;line-height:1.8;">وراء كل منصة عبقرية، عقل يرى المستقبل</p>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:50px;max-width:980px;margin:70px auto 0;">
+
+    <div class="reveal" style="background:rgba(0,212,255,.03);border:1px solid rgba(0,212,255,.14);border-radius:20px;padding:50px 38px 40px;position:relative;overflow:hidden;backdrop-filter:blur(20px);transition:transform .5s,box-shadow .5s;">
+      <div style="position:absolute;top:18px;left:22px;font-family:Orbitron,monospace;font-size:3.5rem;font-weight:900;color:rgba(0,212,255,.04);line-height:1;">01</div>
+      <div style="position:relative;width:158px;height:158px;margin:0 auto 28px;">
+        <div style="position:absolute;inset:-8px;border-radius:50%;border:2px solid transparent;border-top:2px solid #00d4ff;border-right:2px solid rgba(0,212,255,.3);animation:spin 3s linear infinite;"></div>
+        <div style="position:absolute;inset:-16px;border-radius:50%;border:1px solid transparent;border-bottom:1px solid rgba(0,212,255,.2);border-left:1px solid rgba(255,215,0,.3);animation:spin 5s linear infinite reverse;"></div>
+        <img src="assets/osama.jpg" style="width:158px;height:158px;border-radius:50%;object-fit:cover;border:3px solid rgba(0,212,255,.28);box-shadow:0 0 28px rgba(0,212,255,.22);position:relative;z-index:1;">
+      </div>
+      <div style="font-family:Orbitron,monospace;font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:8px;">أسامه البحيري</div>
+      <div style="display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:2px;color:#00d4ff;margin-bottom:18px;background:rgba(0,212,255,.07);border:1px solid rgba(0,212,255,.2);padding:5px 15px;border-radius:50px;">⚡ خبير الذكاء الاصطناعي</div>
+      <div style="width:55px;height:1px;background:linear-gradient(90deg,#00d4ff,transparent);margin:0 auto 18px;"></div>
+      <p style="font-size:.87rem;color:rgba(224,240,255,.48);line-height:1.9;margin-bottom:24px;">خبير متخصص في استخدام الذكاء الاصطناعي وكل ما يتعلق به، ومطور منصة OSA AI 2 لتوليد الفيديوهات والصور.</p>
+      <a href="https://www.facebook.com/share/1DXRbQ27fF/" target="_blank" style="display:inline-flex;align-items:center;gap:10px;padding:12px 28px;background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.28);border-radius:4px;color:#00d4ff;text-decoration:none;font-family:Cairo,sans-serif;font-size:.88rem;font-weight:700;letter-spacing:2px;transition:all .3s;clip-path:polygon(7px 0%,100% 0%,calc(100% - 7px) 100%,0% 100%);">𝐟 &nbsp;تابعني على فيسبوك</a>
+    </div>
+
+    <div class="reveal" style="background:rgba(191,0,255,.03);border:1px solid rgba(191,0,255,.14);border-radius:20px;padding:50px 38px 40px;position:relative;overflow:hidden;backdrop-filter:blur(20px);transition:transform .5s,box-shadow .5s;transition-delay:.2s;">
+      <div style="position:absolute;top:18px;left:22px;font-family:Orbitron,monospace;font-size:3.5rem;font-weight:900;color:rgba(191,0,255,.04);line-height:1;">02</div>
+      <div style="position:relative;width:158px;height:158px;margin:0 auto 28px;">
+        <div style="position:absolute;inset:-8px;border-radius:50%;border:2px solid transparent;border-top:2px solid #bf00ff;border-right:2px solid rgba(191,0,255,.3);animation:spin 3s linear infinite;"></div>
+        <div style="position:absolute;inset:-16px;border-radius:50%;border:1px solid transparent;border-bottom:1px solid rgba(191,0,255,.2);border-left:1px solid rgba(255,215,0,.3);animation:spin 5s linear infinite reverse;"></div>
+        <img src="assets/mohamed.jpg" style="width:158px;height:158px;border-radius:50%;object-fit:cover;border:3px solid rgba(191,0,255,.28);box-shadow:0 0 28px rgba(191,0,255,.22);position:relative;z-index:1;">
+      </div>
+      <div style="font-family:Orbitron,monospace;font-size:1.15rem;font-weight:700;background:linear-gradient(135deg,#fff,#bf00ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px;">محمد البحيري</div>
+      <div style="display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:2px;color:#bf00ff;margin-bottom:18px;background:rgba(191,0,255,.07);border:1px solid rgba(191,0,255,.2);padding:5px 15px;border-radius:50px;">💡 خبير الذكاء الاصطناعي</div>
+      <div style="width:55px;height:1px;background:linear-gradient(90deg,#bf00ff,transparent);margin:0 auto 18px;"></div>
+      <p style="font-size:.87rem;color:rgba(224,240,255,.48);line-height:1.9;margin-bottom:24px;">خبير متخصص في استخدام الذكاء الاصطناعي وكل ما يتعلق به، ومطور منصة The Light لتوليد الفيديوهات والصور.</p>
+      <a href="https://www.facebook.com/share/1CQ5ae5c5i/" target="_blank" style="display:inline-flex;align-items:center;gap:10px;padding:12px 28px;background:rgba(191,0,255,.08);border:1px solid rgba(191,0,255,.28);border-radius:4px;color:#bf00ff;text-decoration:none;font-family:Cairo,sans-serif;font-size:.88rem;font-weight:700;letter-spacing:2px;clip-path:polygon(7px 0%,100% 0%,calc(100% - 7px) 100%,0% 100%);">𝐟 &nbsp;تابعني على فيسبوك</a>
+    </div>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer id="about">
+  <img src="assets/logo-q.jpg" class="footer-logo" alt="Q">
+  <div class="footer-title">QENA AI</div>
+  <p style="color:rgba(224,240,255,0.35); font-size:0.85rem; letter-spacing:2px;">منصة الذكاء الاصطناعي المستقبلية</p>
+  <div class="footer-line"></div>
+  <p class="footer-copy">© 2025 QENA AI — جميع الحقوق محفوظة</p>
+
+  <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px;opacity:.55;transition:opacity .3s;" onmouseover="this.style.opacity='.9'" onmouseout="this.style.opacity='.55'">
+    <img src="assets/om-logo.jpg" style="width:32px;height:32px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.2);filter:grayscale(30%);">
+    <span style="font-family:'Cairo',sans-serif;font-size:.72rem;color:rgba(224,240,255,.5);letter-spacing:2px;">تابع لـ اتحاد مطوري فرشوط</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
